@@ -15,4 +15,4 @@
 
 ### 더 보기
 
-- [프로필](https://peussd55.github.io/) · [글](https://peussd55.github.io/posts/) — 일하며 겪은 문제와 판단을 길게 적은 글
+- [프로필](https://peussd55.vercel.app/) · [글](https://peussd55.vercel.app/posts/) — 일하며 겪은 문제와 판단을 길게 적은 글
